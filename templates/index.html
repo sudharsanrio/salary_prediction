@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 8px;
+        }
+
+        input, select, button {
+            margin-bottom: 16px;
+            padding: 8px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        .error {
+            color: red;
+            text-align: center;
+        }
+
+        /* Custom styling for spacing between input fields */
+        input, select {
+            margin-bottom: 12px; /* Adjusted margin for consistency */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Salary Prediction</h1>
+        <form method="POST" action="/predict">
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required><br>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select><br>
+
+            <label for="education">Education Level:</label>
+            <select id="education" name="education" required>
+                <option value="Bachelor's">Bachelor's</option>
+                <option value="Bachelor's Degree">Bachelor's Degree</option>
+                <option value="Master's">Master's</option>
+                <option value="PhD">PhD</option>
+                <option value="Master's Degree">Master's Degree</option>
+                <option value="High School">High School</option>
+            </select><br>
+
+            <label for="job_title">Job Title:</label>
+            <select id="job_title" name="job_title" required>
+                <option value="Account Manager">Account Manager</option>
+                <option value="Back end Developer">Back end Developer</option>
+                <option value="Business Analyst">Business Analyst</option>
+                <option value="Business Development Manager">Business Development Manager</option>
+                <option value="Business Intelligence Analyst">Business Intelligence Analyst</option>
+                <option value="CEO">CEO</option>
+                <option value="Chief Data Officer">Chief Data Officer</option>
+                <option value="Chief Technology Officer">Chief Technology Officer</option>
+                <option value="Content Marketing Manager">Content Marketing Manager</option>
+                <option value="Copywriter">Copywriter</option>
+                <option value="Creative Director">Creative Director</option>
+                <option value="Customer Service Manager">Customer Service Manager</option>
+                <option value="Customer Service Rep">Customer Service Rep</option>
+                <option value="Customer Service Representative">Customer Service Representative</option>
+                <option value="Customer Success Rep">Customer Success Rep</option>
+                <option value="Data Analyst">Data Analyst</option>
+                <option value="Data Entry Clerk">Data Entry Clerk</option>
+                <option value="Data Scientist">Data Scientist</option>
+                <option value="Delivery Driver">Delivery Driver</option>
+                <option value="Developer">Developer</option>
+                <option value="Digital Marketing Specialist">Digital Marketing Specialist</option>
+                <option value="Director">Director</option>
+                <option value="Director of Business Development">Director of Business Development</option>
+                <option value="Director of Data Science">Director of Data Science</option>
+                <option value="Director of HR">Director of HR</option>
+                <option value="Director of Human Capital">Director of Human Capital</option>
+                <option value="Director of Human Resources">Director of Human Resources</option>
+                <option value="Director of Marketing">Director of Marketing</option>
+                <option value="Director of Operations">Director of Operations</option>
+                <option value="Director of Product Management">Director of Product Management</option>
+                <option value="Director of Sales">Director of Sales</option>
+            </select><br>
+
+            <label for="experience">Years of Experience:</label>
+            <input type="number" id="experience" name="experience" required><br>
+
+            <button type="submit">Predict Salary</button>
+        </form>
+    </div>
+
+</body>
+</html>
